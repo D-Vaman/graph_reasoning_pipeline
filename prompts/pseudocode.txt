@@ -1,0 +1,8 @@
+Convert this Python graph algorithm into structured pseudocode.
+
+- Use numbered steps
+- Include loops and conditions
+- Keep it clear and structured
+
+Code:
+{code}

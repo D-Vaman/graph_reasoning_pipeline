@@ -1,0 +1,14 @@
+You are analyzing a graph problem.
+
+Graph Features:
+{features}
+
+Problem:
+{problem}
+
+1. Identify graph type
+2. Select best algorithm
+3. Explain why
+4. Describe steps briefly
+
+Return structured explanation.
